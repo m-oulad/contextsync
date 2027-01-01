@@ -7,6 +7,8 @@
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen.svg)
 
+![Terminal demo: one contextsync command scans a small FastAPI project, writes PROJECT_CONTEXT.md and copies it to the clipboard](demo.gif)
+
 contextsync is a local command-line tool that scans a software project and writes one
 structured Markdown file, `PROJECT_CONTEXT.md`, that you can hand to any AI assistant.
 
